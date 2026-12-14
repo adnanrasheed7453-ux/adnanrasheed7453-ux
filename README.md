@@ -1,58 +1,75 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:4776E6&height=200&section=header&text=BISEYARD%20Technologies&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Digital%20Experiences&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Adnan%20Rasheed&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%7C%20Machine%20Learning%20%7C%20Python&descAlignY=60&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=4776E6&center=true&vCenter=true&width=600&lines=Welcome+to+BISEYARD+Technologies;Innovation+%7C+Technology+%7C+Creativity;Building+the+Future+with+Technology;Turning+Ideas+Into+Digital+Solutions" />
-
-### Innovation • Technology • Creativity
-
-*Empowering businesses through modern technology and intelligent solutions.*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=BSCS+Student+%40+Superior+University;Aspiring+Machine+Learning+Engineer;Exploring+Artificial+Intelligence;Building+Real+World+ML+Projects" />
 
 </div>
 
 ---
 
-## 🚀 About Us
+## 👨‍💻 About Me
 
-**BISEYARD Technologies** is an emerging technology brand focused on building modern digital solutions.
+- 🎓 BSCS Student at Superior University.
+- 🤖 Passionate about Artificial Intelligence & Machine Learning.
+- 🐍 Learning Python and Data Science.
+- 💡 Interested in building intelligent solutions.
+- 🚀 Working towards becoming a Machine Learning Engineer.
 
-We believe in innovation, creativity, and using technology to solve real-world problems.
-
-## 💻 What We Do
-
-- 🌐 Web Development
-- 🤖 Artificial Intelligence & Machine Learning
-- ⚙️ Software Development
-- 📱 Digital Solutions
-- 🔬 Research & Innovation
-
-## 🛠️ Technologies & Tools
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,html,css,js,react,nodejs,mysql,git,github,vscode&perline=6" />
+<img src="https://skillicons.dev/icons?i=python,cpp,git,github,vscode,mysql&perline=6"/>
 
 </div>
 
-## 🎯 Our Mission
+## 🧠 Machine Learning Skills
 
-To create innovative, reliable, and scalable digital solutions that help businesses grow in the modern technological world.
+- Supervised Learning
+- Logistic Regression
+- Random Forest
+- Decision Trees
+- Data Preprocessing
+- Model Evaluation
+- Scikit-learn
+- Pandas & NumPy
 
-## 🌍 Connect With Us
+## 🚀 Featured Projects
+
+| Project | Technology |
+|---|---|
+| Iris Flower Classification | Python, ML |
+| Fake News Detection | NLP, TF-IDF |
+| House Price Prediction | Regression |
+| Student Performance Prediction | ML |
+| Customer Churn Prediction | Classification |
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=adnanrasheed7453-ux&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adnanrasheed7453-ux&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=adnanrasheed7453-ux&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/adnanrasheed7453-ux">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://www.instagram.com/">
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="mailto:biseyardtechnologies@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="https://www.linkedin.com/in/adnan-rasheed-19403a396/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 </div>
@@ -61,9 +78,10 @@ To create innovative, reliable, and scalable digital solutions that help busines
 
 <div align="center">
 
-### ✨ Innovate. Build. Transform.
+### 💻 Learn • Build • Innovate
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4776E6,50:243B55,100:141E30&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%"/>
 
 </div>
+
 
