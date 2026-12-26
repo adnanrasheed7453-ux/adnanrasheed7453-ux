@@ -1,107 +1,29 @@
  <div align="center">
 
-# ADNAN RASHEED
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,30:172554,65:4F46E5,100:06B6D4&height=250&section=header&text=ADNAN%20RASHEED&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=FOUNDER%20%26%20CEO%20%40%20BISEYARD&descSize=19&descAlignY=60&animation=fadeIn"/>
 
-### Computer Science Student | Aspiring Software Engineer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Founder+%26+CEO+%40+BISEYARD;Software+Engineering+Enthusiast;Artificial+Intelligence+%26+Machine+Learning;Building+Ideas+Into+Technology;Innovation+%7C+Leadership+%7C+Engineering" />
 
-Building software. Solving problems. Creating meaningful digital experiences.
+<br/>
 
-[GitHub](https://github.com/adnanrasheed7453-ux) · [LinkedIn](https://www.linkedin.com/in/adnan-rasheed-19403a396/)
+<a href="https://github.com/adnanrasheed7453-ux">
+<img src="https://img.shields.io/badge/GITHUB-18181B?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/adnan-rasheed-19403a396/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:biseyardtechnologies@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
-</div>
+<br/><br/>
 
----
-
-## ABOUT ME
-
-I'm Adnan Rasheed, a Computer Science student at Superior University with an interest in software development, problem-solving, and emerging technologies.
-
-I enjoy transforming ideas into practical applications and continuously developing my technical skills through hands-on projects.
-
-Currently, I'm focusing on strengthening my software engineering foundations and exploring full-stack development.
-
-- 🎓 Computer Science Student — Superior University
-- 💻 Interested in Software Engineering & Full-Stack Development
-- 🧠 Exploring Artificial Intelligence and Machine Learning
-- 🚀 Learning through practical projects and experimentation
-- 🌍 Working towards building a global career in technology
-
----
-
-## TECHNOLOGY STACK
-
-**Programming Languages**
-
-![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python)
-![C++](https://img.shields.io/badge/C++-18181B?style=flat-square&logo=cplusplus)
-
-**Development Tools**
-
-![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github)
-![VS Code](https://img.shields.io/badge/VS_Code-18181B?style=flat-square&logo=visualstudiocode)
-
-**Data & Machine Learning**
-
-![Pandas](https://img.shields.io/badge/Pandas-18181B?style=flat-square&logo=pandas)
-![NumPy](https://img.shields.io/badge/NumPy-18181B?style=flat-square&logo=numpy)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-18181B?style=flat-square&logo=scikitlearn)
-
----
-
-## FEATURED PROJECTS
-
-| Project | Description |
-|---|---|
-| Fake News Detection | NLP-based news classification using machine learning. |
-| Student Performance Prediction | Predictive analysis of student academic performance. |
-| Customer Churn Prediction | Customer retention prediction using classification models. |
-| House Price Prediction | Machine learning-based house price estimation. |
-| Iris Classification | Supervised learning and classification. |
-| Blood Management System | C++ based donor and blood management application. |
-
-[Explore My Repositories →](https://github.com/adnanrasheed7453-ux?tab=repositories)
-
----
-
-## GITHUB STATISTICS
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=adnanrasheed7453-ux&show_icons=true&hide_border=true&theme=transparent&title_color=60A5FA&icon_color=60A5FA&text_color=CBD5E1"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adnanrasheed7453-ux&layout=compact&hide_border=true&theme=transparent&title_color=60A5FA&text_color=CBD5E1"/>
+<img src="https://komarev.com/ghpvc/?username=adnanrasheed7453-ux&label=PROFILE+VIEWS&color=6366F1&style=for-the-badge"/>
 
 </div>
 
 ---
 
-## CURRENT FOCUS
+<h2 align="center">✦ ABOUT ME</h2>
 
-- Strengthening Data Structures & Algorithms.
-- Learning modern software development practices.
-- Exploring Full-Stack Development.
-- Building practical software applications.
-- Improving problem-solving and engineering skills.
-
----
-
-## CONNECT WITH ME
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/adnan-rasheed-19403a396/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-18181B?style=for-the-badge&logo=github)](https://github.com/adnanrasheed7453-ux)
-
-**Let's build something meaningful.**
-
-</div>
-
----
-
-<div align="center">
-
-*ADNAN RASHEED · SOFTWARE ENGINEERING*
-
-</div>
+I'm **
