@@ -1,149 +1,107 @@
+ <div align="center">
 
-<!-- ================= HERO SECTION ================= -->
+# ADNAN RASHEED
 
-<div align="center">
+### Computer Science Student | Aspiring Software Engineer
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,50:101B35,100:164E63&height=230&section=header&text=ADNAN%20RASHEED&fontSize=55&fontColor=FFFFFF&fontAlignY=42&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20MACHINE%20LEARNING&descSize=15&descAlignY=65&animation=fadeIn"/>
+Building software. Solving problems. Creating meaningful digital experiences.
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Building+Intelligent+Systems.;Exploring+the+Future+of+AI.;Turning+Data+Into+Decisions.;Learning.+Engineering.+Innovating." />
-
-<br/><br/>
-
-<a href="https://github.com/adnanrasheed7453-ux">
-<img src="https://img.shields.io/badge/GITHUB-PORTFOLIO-0B1220?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/adnan-rasheed-19403a396/">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0B1220?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
-</a>
-
-<br/><br/>
+[GitHub](https://github.com/adnanrasheed7453-ux) · [LinkedIn](https://www.linkedin.com/in/adnan-rasheed-19403a396/)
 
 </div>
 
 ---
 
-<!-- ================= PROFILE ================= -->
+## ABOUT ME
 
-## 01 / THE PROFILE
+I'm Adnan Rasheed, a Computer Science student at Superior University with an interest in software development, problem-solving, and emerging technologies.
 
-**Computer Science Student | Aspiring Machine Learning Engineer**
+I enjoy transforming ideas into practical applications and continuously developing my technical skills through hands-on projects.
 
-I am Adnan Rasheed, a Computer Science student passionate about Artificial Intelligence, Machine Learning, and building technology-driven solutions.
+Currently, I'm focusing on strengthening my software engineering foundations and exploring full-stack development.
 
-My focus is on understanding how intelligent systems work, developing practical machine learning projects, and continuously improving my engineering skills.
-
-I believe in learning by building, experimenting with ideas, and turning technical knowledge into real-world applications.
-
-<br/>
-
-| Focus | Direction |
-|:---|:---|
-| Primary Domain | Artificial Intelligence |
-| Specialization | Machine Learning |
-| Programming | Python & C++ |
-| University | Superior University |
-| Current Goal | Machine Learning Engineer |
+- 🎓 Computer Science Student — Superior University
+- 💻 Interested in Software Engineering & Full-Stack Development
+- 🧠 Exploring Artificial Intelligence and Machine Learning
+- 🚀 Learning through practical projects and experimentation
+- 🌍 Working towards building a global career in technology
 
 ---
 
-## 02 / TECHNICAL ARSENAL
+## TECHNOLOGY STACK
+
+**Programming Languages**
+
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python)
+![C++](https://img.shields.io/badge/C++-18181B?style=flat-square&logo=cplusplus)
+
+**Development Tools**
+
+![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github)
+![VS Code](https://img.shields.io/badge/VS_Code-18181B?style=flat-square&logo=visualstudiocode)
+
+**Data & Machine Learning**
+
+![Pandas](https://img.shields.io/badge/Pandas-18181B?style=flat-square&logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-18181B?style=flat-square&logo=numpy)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-18181B?style=flat-square&logo=scikitlearn)
+
+---
+
+## FEATURED PROJECTS
+
+| Project | Description |
+|---|---|
+| Fake News Detection | NLP-based news classification using machine learning. |
+| Student Performance Prediction | Predictive analysis of student academic performance. |
+| Customer Churn Prediction | Customer retention prediction using classification models. |
+| House Price Prediction | Machine learning-based house price estimation. |
+| Iris Classification | Supervised learning and classification. |
+| Blood Management System | C++ based donor and blood management application. |
+
+[Explore My Repositories →](https://github.com/adnanrasheed7453-ux?tab=repositories)
+
+---
+
+## GITHUB STATISTICS
 
 <div align="center">
 
-### Programming & Development
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=adnanrasheed7453-ux&show_icons=true&hide_border=true&theme=transparent&title_color=60A5FA&icon_color=60A5FA&text_color=CBD5E1"/>
 
-<img src="https://skillicons.dev/icons?i=python,cpp,git,github,vscode,mysql&theme=dark"/>
-
-<br/><br/>
-
-### Machine Learning & Data Science
-
-<img src="https://img.shields.io/badge/Scikit--Learn-ML-111827?style=for-the-badge&logo=scikitlearn&logoColor=F7931E"/>
-<img src="https://img.shields.io/badge/Pandas-Data%20Analysis-111827?style=for-the-badge&logo=pandas&logoColor=150458"/>
-<img src="https://img.shields.io/badge/NumPy-Computing-111827?style=for-the-badge&logo=numpy&logoColor=4DABCF"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adnanrasheed7453-ux&layout=compact&hide_border=true&theme=transparent&title_color=60A5FA&text_color=CBD5E1"/>
 
 </div>
 
 ---
 
-## 03 / SELECTED ENGINEERING PROJECTS
+## CURRENT FOCUS
 
-A selection of practical projects exploring machine learning, predictive analytics, and intelligent systems.
+- Strengthening Data Structures & Algorithms.
+- Learning modern software development practices.
+- Exploring Full-Stack Development.
+- Building practical software applications.
+- Improving problem-solving and engineering skills.
 
-| Project | Technical Focus |
-|:---|:---|
-| **Fake News Detection** | NLP, TF-IDF, Classification |
-| **Student Performance Prediction** | Predictive Machine Learning |
-| **Customer Churn Prediction** | Logistic Regression, Random Forest |
-| **House Price Prediction** | Regression, Price Estimation |
-| **Iris Flower Classification** | Supervised Learning |
+---
+
+## CONNECT WITH ME
 
 <div align="center">
 
-<a href="https://github.com/adnanrasheed7453-ux?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-38BDF8?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/adnan-rasheed-19403a396/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-18181B?style=for-the-badge&logo=github)](https://github.com/adnanrasheed7453-ux)
+
+**Let's build something meaningful.**
 
 </div>
 
 ---
 
-## 04 / GITHUB ANALYTICS
-
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=adnanrasheed7453-ux&show_icons=true&hide_border=true&bg_color=050816&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adnanrasheed7453-ux&layout=compact&hide_border=true&bg_color=050816&title_color=38BDF8&text_color=CBD5E1"/>
-
-<br/><br/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=adnanrasheed7453-ux&theme=transparent&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8"/>
+*ADNAN RASHEED · SOFTWARE ENGINEERING*
 
 </div>
-
----
-
-## 05 / CURRENT DIRECTION
-
-- Deepening my Machine Learning foundations.
-- Exploring Artificial Intelligence applications.
-- Building practical Python-based projects.
-- Improving problem-solving and software engineering skills.
-- Working towards becoming a professional ML Engineer.
-
----
-
-## 06 / LET'S CONNECT
-
-<div align="center">
-
-**Open to learning, collaboration, and meaningful tech conversations.**
-
-<br/>
-
-<a href="https://www.linkedin.com/in/adnan-rasheed-19403a396/">
-<img src="https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
-</a>
-
-<a href="https://github.com/adnanrasheed7453-ux">
-<img src="https://img.shields.io/badge/GITHUB-0B1220?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<sub>ADNAN RASHEED · AI & MACHINE LEARNING</sub>
-
-<br/>
-
-<sub>BUILD WITH PURPOSE. ENGINEER WITH PRECISION. INNOVATE WITHOUT LIMITS.</sub>
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:164E63,50:101B35,100:050816&height=110&section=footer"/>
-
-
-
-
